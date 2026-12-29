@@ -3,4 +3,4 @@ requests>=2.31
 jsonschema>=4.21
 allure-pytest>=2.13
 pytest-html>=4.1
-ruff>=0.6
+ruff>=0.17.8
